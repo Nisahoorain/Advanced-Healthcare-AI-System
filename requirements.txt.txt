@@ -1,0 +1,13 @@
+torch>=2.0.0
+transformers
+timm
+scikit-learn
+pandas
+numpy
+shap
+matplotlib
+seaborn
+jupyter
+kaggle
+datasets
+huggingface_hub
